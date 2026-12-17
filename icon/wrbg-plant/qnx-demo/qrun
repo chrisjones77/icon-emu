@@ -1,0 +1,3 @@
+stty -edit -echo
+/tmp/qdemo
+stty +edit +echo

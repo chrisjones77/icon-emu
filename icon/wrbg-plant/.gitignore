@@ -1,0 +1,14 @@
+/assets/
+/src/
+/tests/
+/third_party/
+/build/
+/dist/
+/evidence/
+/qnx-demo/evidence/
+/qnx-demo/qdemo
+__pycache__/
+*.img
+*.bin
+*.rom
+*.zip
